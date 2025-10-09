@@ -1,8 +1,8 @@
 import 'beverage.dart';
 
 abstract class CondimentDecorator extends Beverage {
-  Beverage beverage;
+  final Beverage beverage;
   String getDescription();
 
-  CondimentDecorator(this.beverage);
+  CondimentDecorator({required this.beverage});
 }

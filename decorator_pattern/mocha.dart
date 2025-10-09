@@ -4,7 +4,7 @@ import 'beverage.dart';
 import 'condiment_decorator.dart';
 
 class Mocha extends CondimentDecorator {
-  Mocha(Beverage beverage) : super(beverage);
+  Mocha({required super.beverage});
 
   @override
   String getDescription() {
